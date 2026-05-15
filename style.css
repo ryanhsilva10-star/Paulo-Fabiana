@@ -1,0 +1,79 @@
+body{
+  font-family: Arial;
+  margin: 0%;
+  padding: 0%;
+  width: auto;
+  background-color: rgb(55, 168, 243);
+}
+
+.Inicio{
+    text-align: center;
+    color: #1450f7;
+}
+
+/* Titulo */
+h1{
+  text-align: center;
+  color: #0011ff;
+}
+
+p{
+    text-align: center;
+  color: #1450f7;  
+}
+
+
+form{
+  background: rgb(31, 147, 224);
+  padding: 20px;
+  border-radius: 15px;
+  width: 300px;
+  margin: auto;
+  box-shadow: 0 0 10px rgba(0,0,0,0.2);
+}
+
+/* Campos */
+input{
+  width: 90%;
+  padding: 10px;
+  margin-top: 10px;
+  border-radius: 8px;
+}
+
+
+button{
+  width: 100%;
+  padding: 10px;
+  margin-top: 15px;
+  background: #1075e9;
+  border-radius: 20px;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+
+table{
+  width: 90%;
+  margin: 30px auto;
+  border-collapse: collapse;
+  background: white;
+}
+
+/* Células */
+th, td{
+  border: 1px solid rgb(34, 159, 243);
+  padding: 10px;
+  text-align: center;
+}
+
+/* Gráfico */
+canvas{
+  width: 80% !important;
+  max-width: 800px;
+  margin: 30px auto;
+  display: block;
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+}
